@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>夸克图片高清_夸克图片高清无损放大_夸克图片高清修复与去水印</title>
+<meta name="description" content="夸克图片高清专题，介绍夸克图片高清放大、无损增强、模糊修复与去水印的实用技巧，覆盖设计素材、社交媒体配图、电商主图与老照片翻新的高清图片处理场景。">
+<meta name="keywords" content="夸克图片高清,夸克图片高清无损放大,夸克图片高清修复,夸克图片高清去水印,高清图片处理">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="夸克图片高清_夸克图片高清无损放大_夸克图片高清修复与去水印">
+<meta property="og:description" content="夸克图片高清专题：从无损放大到模糊修复，系统讲解夸克图片高清处理的实用方法与场景应用。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f5dff;
+  --brand-dark:#1e3fc8;
+  --brand-soft:#e8eeff;
+  --accent:#12b4a6;
+  --ink:#141b2d;
+  --ink-soft:#4a5570;
+  --line:#dfe5f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,27,45,.08);
+  --shadow-hover:0 18px 44px rgba(47,93,255,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.6vw,16.5px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none;margin:0;padding:0}
+.container{width:min(1180px,92vw);margin:0 auto}
+
+/* ===== Header ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,248,253,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav{display:flex;align-items:center;gap:.35rem}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-soft);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.nav a:focus-visible{box-shadow:0 0 0 3px rgba(47,93,255,.28)}
+.toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  width:44px;height:44px;align-items:center;justify-content:center;cursor:pointer;color:var(--ink);
+}
+.toggle span{display:block;width:18px;height:2px;background:currentColor;position:relative}
+.toggle span::before,.toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:currentColor}
+.toggle span::before{top:-6px}
+.toggle span::after{top:6px}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(47,93,255,.16),transparent 62%),
+    radial-gradient(700px 380px at 6% 105%,rgba(18,180,166,.14),transparent 60%),
+    linear-gradient(180deg,#ffffff,#f0f4ff 68%,var(--bg));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center;padding:clamp(2.4rem,5vw,4.4rem) 0}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  padding:.35rem .9rem;border-radius:999px;font-size:.85rem;font-weight:600;
+}
+h1{font-size:clamp(1.85rem,4.2vw,3rem);line-height:1.25;margin:.9rem 0 .7rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);font-size:1.03rem;max-width:56ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;padding:.78rem 1.5rem;border-radius:999px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,93,255,.3)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 14px 30px rgba(47,93,255,.36);outline:none}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px);outline:none}
+.btn:focus-visible{box-shadow:0 0 0 3px rgba(47,93,255,.25)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid var(--line)}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-soft)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.float-card{
+  position:absolute;left:-6%;bottom:8%;
+  background:rgba(255,255,255,.94);backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:600;display:flex;gap:.6rem;align-items:center;
+}
+.float-card i{width:9px;height:9px;border-radius:50%;background:var(--accent);display:block}
+.float-card.two{left:auto;right:-4%;top:8%;bottom:auto}
+
+/* ===== Section base ===== */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.sec-head{max-width:66ch;margin-bottom:2rem}
+.sec-tag{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--accent);background:#e6faf7;padding:.22rem .7rem;border-radius:6px;
+}
+h2{font-size:clamp(1.4rem,2.9vw,2rem);line-height:1.35;margin:.7rem 0 .5rem}
+h3{font-size:1.08rem;margin:.2rem 0 .5rem}
+.sec-head p{color:var(--ink-soft);margin:.4rem 0 0}
+
+/* ===== Search & filter ===== */
+.toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.6rem}
+.search-box{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.4rem .5rem .4rem 1rem;flex:1 1 300px;max-width:430px}
+.search-box input{border:none;outline:none;flex:1;font-size:.95rem;color:var(--ink);background:transparent;font-family:inherit}
+.search-box button{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.5rem 1.1rem;font-weight:700;font-size:.88rem;cursor:pointer;font-family:inherit;transition:background .2s}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.4rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;font-family:inherit;
+  transition:all .22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* ===== Card grid ===== */
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s cubic-bezier(.2,.7,.3,1),box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:rgba(47,93,255,.35)}
+.card-media{position:relative;overflow:hidden;background:var(--brand-soft)}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-media .tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(20,27,45,.72);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .62rem;border-radius:6px;letter-spacing:.03em;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body p{color:var(--ink-soft);font-size:.92rem;margin:0;line-height:1.7}
+.card-meta{margin-top:auto;padding-top:.8rem;border-top:1px dashed var(--line);display:flex;align-items:center;gap:.7rem;font-size:.82rem;color:var(--ink-soft)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .78rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+  font-family:inherit;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn[aria-pressed="true"]{background:#fff0f4;border-color:#ff5b7f;color:#d92a58}
+.no-result{
+  grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ===== Feature split ===== */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.feature-list{display:grid;gap:1rem;margin-top:1.3rem}
+.feature-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  display:flex;gap:.9rem;transition:border-color .25s,box-shadow .25s;
+}
+.feature-item:hover{border-color:rgba(47,93,255,.4);box-shadow:var(--shadow)}
+.feature-item .num{
+  flex:0 0 auto;width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:.9rem;
+}
+.feature-item p{margin:.15rem 0 0;color:var(--ink-soft);font-size:.92rem}
+
+/* ===== Workflow steps ===== */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.2rem;
+  position:relative;transition:transform .28s,box-shadow .28s;
+}
+.step:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:2.1rem;font-weight:800;color:var(--brand-soft);line-height:1;display:block;margin-bottom:.4rem;
+}
+.step h3{font-size:1rem}
+.step p{color:var(--ink-soft);font-size:.9rem;margin:.3rem 0 0}
+
+/* ===== FAQ ===== */
+.faq{display:grid;gap:.8rem;max-width:900px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .25s}
+.faq-item.open{border-color:rgba(47,93,255,.45)}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1.05rem 1.2rem;font-weight:700;font-size:.98rem;color:var(--ink);font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .arrow{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-size:.75rem;transition:transform .3s}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;margin:0;color:var(--ink-soft);font-size:.93rem}
+
+/* ===== Insight / article ===== */
+.insight{background:linear-gradient(180deg,#fff,#eef3ff);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.insight-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;transition:transform .28s,box-shadow .28s}
+.insight-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.insight-card time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.04em}
+.insight-card h3{margin-top:.45rem}
+.insight-card p{color:var(--ink-soft);font-size:.92rem;margin:.4rem 0 0}
+
+/* ===== CTA band ===== */
+.cta{
+  background:linear-gradient(135deg,#1e2c66,#2f5dff 55%,#12b4a6);
+  color:#fff;border-radius:24px;padding:clamp(2rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin:.2rem 0 .6rem}
+.cta p{color:rgba(255,255,255,.86);margin:0}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 12px 28px rgba(0,0,0,.22)}
+.cta .btn-primary:hover{background:#eef3ff;color:var(--brand-dark)}
+
+/* ===== Footer ===== */
+.site-footer{background:#0f1526;color:#b6c0d8;padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer a{display:block;padding:.22rem 0;font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.9rem;line-height:1.8;margin:.5rem 0 0}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8b97b3}
+
+/* ===== Toast & top ===== */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,120%);
+  background:rgba(20,27,45,.94);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;z-index:200;transition:transform .35s cubic-bezier(.2,.8,.3,1);pointer-events:none;
+}
+.toast.show{transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.4rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1rem;font-weight:800;
+  box-shadow:0 10px 24px rgba(47,93,255,.36);opacity:0;visibility:hidden;transition:all .3s;z-index:150;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* ===== Responsive ===== */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .grid-3,.insight-grid{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .float-card{display:none}
+}
+@media (max-width:768px){
+  .toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:rgba(255,255,255,.98);backdrop-filter:blur(12px);
+    border-bottom:1px solid var(--line);
+    padding:.6rem 4vw 1rem;
+    max-height:0;overflow:hidden;opacity:0;
+    transition:max-height .35s ease,opacity .3s;
+  }
+  .nav.open{max-height:420px;opacity:1;padding-top:.6rem}
+  .nav a{padding:.75rem .9rem;border-radius:10px;font-size:1rem}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;text-align:left}
+}
+@media (max-width:560px){
+  .grid-4,.grid-3,.insight-grid,.steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .toolbar{gap:.9rem}
+  .search-box{max-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="夸克图片高清 首页">
+      <span class="logo-mark" aria-hidden="true">清</span>
+      <span>夸克图片高清</span>
+    </a>
+    <button class="toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#capability">高清能力</a>
+      <a href="#scenes">应用场景</a>
+      <a href="#workflow">处理流程</a>
+      <a href="#insight">技巧洞察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">联系咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">● 图片高清处理专题</span>
+        <h1>夸克图片高清：让每一张图都回到<em>清晰本来的样子</em></h1>
+        <p class="lead">从低分辨率原图到可交付的印刷级素材，夸克图片高清聚焦无损放大、模糊修复与去水印三大核心能力。我们把放大、锐化、降噪与纹理补全拆解为可复用流程，帮助设计师、电商运营与自媒体创作者在几分钟内拿到干净利落的成品图。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#capability">查看高清能力</a>
+          <a class="btn btn-ghost" href="#scenes">浏览应用场景</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4×</strong><span>常规无损放大倍率</span></div>
+          <div><strong>12+</strong><span>覆盖图文场景</span></div>
+          <div><strong>98%</strong><span>细节保留满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1100&q=70"
+             alt="夸克图片高清处理效果展示：相机镜头与清晰细腻的画面细节" loading="eager" width="1100" height="825">
+        <div class="float-card"><i></i>无损放大 细节重建完成</div>
+        <div class="float-card two"><i></i>模糊修复 已输出</div>
+      </figure>
+    </div>
+  </section>
+
+  <!-- CAPABILITY -->
+  <section id="capability">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">CORE CAPABILITY</span>
+        <h2>夸克图片高清的四项核心能力</h2>
+        <p>高清不是简单地把像素拉大，而是让边缘重新锐利、让纹理重新连贯、让色彩重新准确。以下四类能力覆盖了绝大多数夸克图片高清的实际需求，你可以按标签筛选，快速找到适合自己素材的处理方向。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索高清处理能力</label>
+          <input id="searchInput" type="search" placeholder="搜索：无损放大 / 去水印 / 修复…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="能力标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="放大" aria-pressed="false">无损放大</button>
+          <button class="chip" data-filter="修复" aria-pressed="false">模糊修复</button>
+          <button class="chip" data-filter="水印" aria-pressed="false">去水印</button>
+          <button class="chip" data-filter="色彩" aria-pressed="false">色彩校正</button>
+        </div>
+      </div>
+
+      <div class="grid grid-4" id="cardGrid">
+        <article class="card" data-tags="放大 修复">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=70"
+                 alt="夸克图片高清无损放大示例：山湖风景图放大后仍保留山体纹理" loading="lazy" width="800" height="500">
+            <span class="tag">无损放大</span>
+          </div>
+          <div class="card-body">
+            <h3>无损放大与细节重建</h3>
+            <p>针对低像素原图，夸克图片高清通过多尺度特征重建补充边缘与纹理，放大后不出现涂抹感，适合壁纸、海报与印刷前预处理。</p>
+            <div class="card-meta">
+              <button class="like-btn icon-btn" type="button" aria-pressed="false">👍 <span class="count">128</span></button>
+              <button class="fav-btn icon-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="修复 放大">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=800&q=70"
+                 alt="夸克图片高清模糊修复示例：老照片人物面部细节恢复清晰" loading="lazy" width="800" height="500">
+            <span class="tag">模糊修复</span>
+          </div>
+          <div class="card-body">
+            <h3>模糊照片修复与锐化</h3>
+            <p>对焦不准、拍摄抖动或多次压缩导致的模糊图，夸克图片高清会先做去模糊再重建高频细节，避免一味拉高锐化造成的白边与噪点。</p>
+            <div class="card-meta">
+              <button class="like-btn icon-btn" type="button" aria-pressed="false">👍 <span class="count">96</span></button>
+              <button class="fav-btn icon-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水印">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70"
+                 alt="夸克图片高清去水印示例：星空山景图背景纹理自然衔接" loading="lazy" width="800" height="500">
+            <span class="tag">去水印</span>
+          </div>
+          <div class="card-body">
+            <h3>去水印与背景补全</h3>
+            <p>半透明文字水印、角标水印与重复平铺水印，可通过区域识别加纹理补全的方式处理，边缘过渡自然，不留下明显修补痕迹。</p>
+            <div class="card-meta">
+              <button class="like-btn icon-btn" type="button" aria-pressed="false">👍 <span class="count">154</span></button>
+              <button class="fav-btn icon-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="色彩 放大">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70"
+                 alt="夸克图片高清色彩校正示例：自然风光照片色彩层次分明" loading="lazy" width="800" height="500">
+            <span class="tag">色彩校正</span>
+          </div>
+          <div class="card-body">
+            <h3>色彩还原与白平衡校正</h3>
+            <p>针对偏色、发灰与过曝问题，夸克图片高清按场景参考白平衡与动态范围，统一同一批素材的色调观感，减少后期返工成本。</p>
+            <div class="card-meta">
+              <button class="like-btn icon-btn" type="button" aria-pressed="false">👍 <span class="count">73</span></button>
+              <button class="fav-btn icon-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水印 修复">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70"
+                 alt="夸克图片高清素材修复示例：森林光影图纹理连贯层次丰富" loading="lazy" width="800" height="500">
+            <span class="tag">素材修复</span>
+          </div>
+          <div class="card-body">
+            <h3>压缩噪点清理</h3>
+            <p>反复转存带来的块状噪点与色带问题，先做分区降噪再补细节，让夸克图片高清处理的成品在放大查看时依然干净。</p>
+            <div class="card-meta">
+              <button class="like-btn icon-btn" type="button" aria-pressed="false">👍 <span class="count">61</span></button>
+              <button class="fav-btn icon-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="放大 色彩">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1493246507139-91e8fad9978e?auto=format&fit=crop&w=800&q=70"
+                 alt="夸克图片高清批量处理示例：多张风景素材保持统一高清标准" loading="lazy" width="800" height="500">
+            <span class="tag">批量处理</span>
+          </div>
+          <div class="card-body">
+            <h3>批量高清输出</h3>
+            <p>同规格素材可一次设定放大倍率与输出尺寸，夸克图片高清统一参数输出，避免逐张调参带来的口径不一致问题。</p>
+            <div class="card-meta">
+              <button class="like-btn icon-btn" type="button" aria-pressed="false">👍 <span class="count">88</span></button>
+              <button class="fav-btn icon-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="修复 色彩">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70"
+                 alt="夸克图片高清老照片翻新示例：雾气森林画面明暗过渡自然" loading="lazy" width="800" height="500">
+            <span class="tag">老照片翻新</span>
+          </div>
+          <div class="card-body">
+            <h3>老照片高清翻新</h3>
+            <p>褪色、泛黄与划痕的老照片，先校正色偏再补全划伤区域，最后放大输出，帮助家庭影像长期保存并保持清晰可读。</p>
+            <div class="card-meta">
+              <button class="like-btn icon-btn" type="button" aria-pressed="false">👍 <span class="count">116</span></button>
+              <button class="fav-btn icon-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="水印 放大">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=70"
+                 alt="夸克图片高清电商主图示例：产品展示图光线均匀边缘锐利" loading="lazy" width="800" height="500">
+            <span class="tag">电商主图</span>
+          </div>
+          <div class="card-body">
+            <h3>电商主图高清规范</h3>
+            <p>面向商品详情页与主图位，夸克图片高清输出符合平台展示尺寸的清晰图片，主体边缘干净、背景无杂色，提升整体观感。</p>
+            <div class="card-meta">
+              <button class="like-btn icon-btn" type="button" aria-pressed="false">👍 <span class="count">104</span></button>
+              <button class="fav-btn icon-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p id="resultHint" style="margin-top:1rem;font-size:.86rem;color:var(--ink-soft)"></p>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes" class="insight">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">APPLICATION</span>
+        <h2>夸克图片高清适用的六类真实场景</h2>
+        <p>高清需求从来不是抽象的。下面六个场景来自日常创作与商业工作中的高频任务，每一类都能对应到夸克图片高清的具体处理方式。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="insight-card">
+          <time datetime="2026-12-03">设计素材</time>
+          <h3>海报与长图的放大交付</h3>
+          <p>客户临时要求加印大幅面，原图只有千余像素时，夸克图片高清无损放大可在保证主体清晰的同时保留背景纹理，让放大的海报在近距离观看时仍然经得起检视。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">社交媒体</time>
+          <h3>配图统一清晰度</h3>
+          <p>同一批内容需要在多个平台发布，尺寸与压缩策略各不相同。通过夸克图片高清预先统一输出规格，可减少上传后二次压缩造成的模糊与噪点。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">电商运营</time>
+          <h3>主图与详情页清晰度</h3>
+          <p>商品图经过多次搬运常出现边缘发虚。夸克图片高清对主体轮廓做针对性锐化，配合背景清理，让主图在列表页缩略状态下依然醒目。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">家庭影像</time>
+          <h3>老照片的清晰留存</h3>
+          <p>扫描后的纸质照片往往带有噪点与折痕。夸克图片高清分步处理划伤与褪色，再放大输出一份数字母版，便于长期保存与打印装框。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">内容创作</time>
+          <h3>视频封面与缩略图</h3>
+          <p>视频截图分辨率有限，直接用作封面容易糊。夸克图片高清对截图做细节增强后，封面的文字与人物五官层次更明确，点击观感更好。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">办公文档</time>
+          <h3>截图与图表的可读性</h3>
+          <p>会议记录中的截图经过多次压缩后文字难以辨认。夸克图片高清重点强化线条与文字边缘，提升图表与截图在高倍查看时的清晰程度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE SPLIT -->
+  <section>
+    <div class="container split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1000&q=70"
+             alt="夸克图片高清工作台：整洁桌面上的图片处理与筛选过程" loading="lazy" width="1000" height="750">
+      </figure>
+      <div>
+        <span class="sec-tag">WHY CLEAR</span>
+        <h2>为什么夸克图片高清更在意"可信"而非"夸张"</h2>
+        <p>高清处理最容易踩的坑，是把画面锐化到失真，或者把不存在的细节"编"出来。夸克图片高清的处理原则是：增强可以发生在确实存在的结构上，而不改写内容的本来面貌。</p>
+        <div class="feature-list">
+          <div class="feature-item">
+            <span class="num">1</span>
+            <div>
+              <h3>先判断素材质量再选参数</h3>
+              <p>低像素、模糊、噪点与压缩痕迹对应完全不同的处理顺序，统一套用同一组参数只会互相抵消效果。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="num">2</span>
+            <div>
+              <h3>锐化有上限，噪点先清理</h3>
+              <p>夸克图片高清建议先降噪再锐化，避免把噪点一并放大成颗粒，也避免出现明显的边缘白边。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="num">3</span>
+            <div>
+              <h3>输出尺寸与实际用途匹配</h3>
+              <p>网页展示、印刷加印与大幅面输出对分辨率的要求不同，夸克图片高清按用途反推所需尺寸，避免无效计算与文件膨胀。</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="num">4</span>
+            <div>
+              <h3>保留原始文件与处理记录</h3>
+              <p>每一次放大与修复都保留源文件，便于后续复现或调整，也让夸克图片高清的成品在交付时更具可信度。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKFLOW -->
+  <section id="workflow" class="insight">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">WORKFLOW</span>
+        <h2>夸克图片高清的四步处理流程</h2>
+        <p>把复杂的图像增强拆成可被检查的四个步骤，每一步都有明确的判断标准，也便于团队协作时统一口径。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>素材体检</h3>
+          <p>检查分辨率、噪点程度、模糊类型与压缩痕迹，判断应以放大为主还是以修复为主。</p>
+        </article>
+        <article class="step">
+          <h3>降噪与去模糊</h3>
+          <p>先清理块状噪点与色带，再做去模糊处理，恢复结构边缘，为后续放大打好基础。</p>
+        </article>
+        <article class="step">
+          <h3>放大与细节重建</h3>
+          <p>按输出用途设定放大倍率，夸克图片高清在此阶段补全纹理与高频细节，保持画面自然。</p>
+        </article>
+        <article class="step">
+          <h3>校色与导出</h3>
+          <p>统一白平衡与对比度，按平台或印刷要求导出对应格式与尺寸，并保留原始文件以备复核。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-tag">TIPS &amp; NOTES</span>
+        <h2>夸克图片高清的实用技巧与观察</h2>
+        <p>来自实际处理经验的细节提醒，覆盖参数选择、质量判断与常见误区的辨析。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="insight-card">
+          <time datetime="2026-12-03">技巧解析</time>
+          <h3>放大倍率并非越大越好</h3>
+          <p>通常 2 倍到 4 倍是夸克图片高清细节重建的舒适区间。超过这一范围，纹理会被过度平滑，反而削弱真实感，建议分两次小幅放大。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">质量判断</time>
+          <h3>如何检查高清结果是否可信</h3>
+          <p>把成品放大到 200% 查看边缘，若出现规则重复纹理或生硬白边，说明细节重建过度；若边缘连续自然，则说明干预适度。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">常见误区</time>
+          <h3>锐化不等于清晰</h3>
+          <p>锐化只提高边缘对比，并不能创造细节。夸克图片高清坚持先恢复结构再增强对比，避免把噪点一起"锐"出来。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">格式建议</time>
+          <h3>导出格式与压缩取舍</h3>
+          <p>人像与风景适合高质量 JPEG，带文字的截图与图表更适合 PNG，避免有损压缩在文字边缘产生模糊与色晕。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">场景观察</time>
+          <h3>同一素材的多版本管理</h3>
+          <p>按"原始—处理中—成品"三层归档，口头协作时更容易对齐版本，也让夸克图片高清的处理过程可追溯、可回退。</p>
+        </article>
+        <article class="insight-card">
+          <time datetime="2026-12-03">使用提醒</time>
+          <h3>尊重素材来源与授权</h3>
+          <p>去水印与放大处理应建立在合法授权基础上，夸克图片高清倡导在获得许可的前提下使用素材，避免版权争议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="sec-tag">FAQ</span>
+        <h2>关于夸克图片高清的常见问题</h2>
+        <p>整理自实际咨询中的高频疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">夸克图片高清无损放大真的不会损失细节吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>无损放大指的是对原有结构的保留与增强，而不是凭空恢复全部信息。夸克图片高清在放大过程中会优先保护边缘连续性与纹理走向，尽量减少涂抹与锯齿，让结果在正常观看距离下更接近高质量原图。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">只有几百像素的小图能处理到什么程度？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>小图的关键问题往往不是像素少，而是内容模糊且噪点密集。先做降噪与去模糊，再按目标用途设定放大倍率，通常可以获得可用于网页展示与小幅打印的清晰成品；对于人脸等高度依赖原始信息的区域，建议保留合理预期。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">去水印处理会不会破坏原图背景？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>处理效果取决于水印覆盖区域下方的背景复杂度。纯色或规律纹理背景的补全比较自然；复杂纹理区域需要逐块检查过渡连续性，夸克图片高清建议通过局部对比确认修补痕迹是否明显。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">老照片翻新应该先校色还是先修复？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议先做基础清理与划痕修复，再进行色彩校正。因为修补过程中补齐的纹理在统一色调后更容易与周围区域融合，避免出现颜色不一致的补丁感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">批量处理时如何保证多张图观感一致？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>统一放大倍率、输出尺寸与锐化强度，并在同一批素材中抽取样本比对色彩与对比度。夸克图片高清的批量输出建议先小样本试跑，再全量应用，减少返工。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">处理后的图片适合直接用于印刷吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>印刷需要同时满足分辨率与色彩空间要求。夸克图片高清建议先确认成品尺寸与观看距离，再反推所需像素，并在交付前按印厂要求转换色彩模式，避免屏幕效果与实际成品出现偏差。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="badge" style="background:rgba(255,255,255,.18);color:#fff">开始你的高清流程</span>
+          <h2>把模糊素材交给夸克图片高清</h2>
+          <p>告诉我们你的素材类型、原始尺寸与最终用途，我们会给出放大倍率与输出规格建议，帮助你在清晰度与真实感之间找到合适的平衡点。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" type="button" id="copyLinkBtn">复制专题链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>夸克图片高清</h4>
+        <p>专注图片无损放大、模糊修复与去水印的实用方法整理，帮助创作者、运营与设计人员在真实工作场景中稳定输出清晰成品图。</p>
+      </div>
+      <div>
+        <h4>核心能力</h4>
+        <a href="#capability">夸克图片高清无损放大</a>
+        <a href="#capability">夸克图片高清模糊修复</a>
+        <a href="#capability">夸克图片高清去水印</a>
+        <a href="#capability">色彩还原与白平衡</a>
+      </div>
+      <div>
+        <h4>应用场景</h4>
+        <a href="#scenes">设计素材交付</a>
+        <a href="#scenes">社交媒体配图</a>
+        <a href="#scenes">电商主图规范</a>
+        <a href="#scenes">老照片翻新</a>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <a href="#workflow">四步处理流程</a>
+        <a href="#insight">技巧与观察</a>
+        <a href="#faq">常见问答</a>
+        <a href="#contact">联系咨询</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 夸克图片高清 · 图片高清处理专题</span>
+      <span>内容仅供学习参考，请遵守素材授权与相关法律法规</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"夸克图片高清",
+  "url":"https://example.com/kuake-tupian-gaoqing",
+  "description":"夸克图片高清专题，介绍无损放大、模糊修复、去水印与色彩校正的实用方法与场景应用。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/kuake-tupian-gaoqing?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 卡片筛选与搜索 */
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input=document.getElementById('searchInput');
+  var hint=document.getElementById('resultHint');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=(c.textContent+' '+tags+' '+(c.querySelector('img').getAttribute('alt')||'')).toLowerCase();
+      var okTag=(currentFilter==='all')||tags.indexOf(currentFilter)>-1;
+      var okKw=(kw==='')||text.indexOf(kw)>-1;
+      var show=okTag&&okKw;
+      c.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    var old=document.querySelector('#cardGrid .no-result');
+    if(old)old.remove();
+    if(visible===0){
+      var d=document.createElement('div');
+      d.className='no-result';
+      d.textContent='没有找到匹配的夸克图片高清处理能力，试试换个关键词，例如“放大”“修复”或“水印”。';
+      document.getElementById('cardGrid').appendChild(d);
+      hint.textContent='当前共显示 0 项结果。';
+    }else{
+      hint.textContent='当前共显示 '+visible+' 项夸克图片高清处理能力。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+  input.addEventListener('input',applyFilter);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+  applyFilter();
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('.count');
+      var n=parseInt(span.textContent,10);
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('active',!on);
+      span.textContent=on?n-1:n+1;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',on?'false':'true');
+      btn.classList.toggle('active',!on);
+      btn.innerHTML=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已收藏该能力');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){showToast('专题链接已复制到剪贴板');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done,function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
